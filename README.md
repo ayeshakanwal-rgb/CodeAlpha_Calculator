@@ -21,7 +21,7 @@ This project allows users to perform arithmetic operations, supports keyboard in
 
 - HTML5
 - CSS3
-- JavaScript (ES6)
+- JavaScript 
 
 
 ## ⚙️ Usage
